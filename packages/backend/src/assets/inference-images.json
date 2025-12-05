@@ -1,12 +1,12 @@
 {
   "whispercpp": {
-    "default": "quay.io/ramalama/ramalama-whisper-server@sha256:72bce4bed86e7f72e41c60960dd7b1fd9b5115328f520ddcae5dbdd689376995"
+    "default": "quay.io/ramalama/ramalama-whisper-server@sha256:9a273a14679a9d8012b923b8dd3987c9dd58aea7fc7cc199bcce8b0e1a29fe60"
   },
   "llamacpp": {
-    "default": "quay.io/ramalama/ramalama-llama-server@sha256:4e56101073e0bd6f2f2e15839b64315656d0dbfc1331a3385f2ae722e13f2279",
-    "cuda": "quay.io/ramalama/cuda-llama-server@sha256:56efc824e5b3ae6a6a11e9537ed9e2ac05f9f9fc6f2e81a55eb67b662c94fe95"
+    "default": "quay.io/ramalama/ramalama-llama-server@sha256:c32bf180cba55b0e68c34c1f21692d729d816de07801d3e6c24fd4775bd28189",
+    "cuda": "quay.io/ramalama/cuda-llama-server@sha256:b93d7143faf740519b22b18aa373aaff777fe66e4b13aee73f8c51e4a30a661b"
   },
   "openvino": {
-    "default": "quay.io/ramalama/openvino@sha256:670d91cc322933cc4263606459317cd4ca3fcfb16d59a46b11dcd498c2cd7cb5"
+    "default": "quay.io/ramalama/openvino@sha256:4e8d2ea5b35a53bf766db167628a31843c1ffe0c652159280bf267424f7d1986"
   }
 }
